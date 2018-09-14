@@ -9,7 +9,7 @@ The concept of identity is tied to how we perceive ourselves and to what others 
 
 Using Photoshop, create 3 different portraits:
 * **hybrid**: A seamless and realistic hybrid person that blends elements from 3 different people
-* **hard-glitch**: A glitchy or hard-edge collage in which the edits are visible
+* **hard-glitch**: A glitchy or hard-edge collage in which the edges are visible
 * **animal**: A version in which your face is combined with that of an animal
 
 Preparing and Turning in your work:
