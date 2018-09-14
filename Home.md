@@ -1,8 +1,7 @@
 # Welcome to the NYU_DigitalArt_F18 wiki!
+_You will turn in your class assignments here_
 
-You will turn in your class assignments here:
-
-## Week one:
+## Project One: Hybrid Portraits with Photoshop
 ## **DUE THUR SEPT 20TH, by 5PM**
 
 1/ Hybrid Portraits
