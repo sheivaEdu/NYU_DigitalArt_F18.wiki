@@ -19,7 +19,7 @@ Preparing and Turning in your work:
 * Include a text file that summarizes all your works, with original, unique titles, and any (optional) descriptions you'd like to include (keep descriptions between a sentence and a paragraph).
 
 ***
-## Turn in your link to your homework folder here:
+## Turn in your link to your Hybrid Portrait homework folder here:
 
 1. [Your Full Name](your-googledrive-link.com)
 2. [Your Full Name](your-googledrive-link.com)
