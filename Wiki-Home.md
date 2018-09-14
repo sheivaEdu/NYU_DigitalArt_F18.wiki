@@ -32,10 +32,11 @@ Preparing and Turning in your work:
 9. [Your Full Name](your-googledrive-link.com)
 10. [Your Full Name](your-googledrive-link.com)
 11. [Your Full Name](your-googledrive-link.com)
-12. [Jenna Rim](https://drive.google.com/drive/folders/143D0Qavo_Q7xY3RfB2G49kSE4G7RWwj7?usp=sharing)
+12. [Your Full Name](your-googledrive-link.com)
 13. [Your Full Name](your-googledrive-link.com)
 14. [Your Full Name](your-googledrive-link.com)
-15. [Your Full Name](your-googledrive-link.com)
+15. [Ju Hee Noh](https://drive.google.com/drive/folders/1sSQ_zm4Hwz4Ug8bU5gnaCWzrPD5M30dl?usp=sharing)
 16. [Your Full Name](your-googledrive-link.com)
 17. [Your Full Name](your-googledrive-link.com)
 18. [Your Full Name](your-googledrive-link.com)
+
