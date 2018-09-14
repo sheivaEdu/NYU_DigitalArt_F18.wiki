@@ -1,6 +1,6 @@
 # Welcome to the NYU_DigitalArt_F18 wiki!
 
-You can drop your class assignments here:
+You will turn in your class assignments here:
 
 ## Week one:
 ## **DUE THUR SEPT 20TH, by 5PM**
